@@ -43,6 +43,10 @@ val releaseSigningReady: Boolean = releaseKeystorePath != null &&
 
 android {
     namespace = "com.yunx.app"
+    buildTypes.getByName("debug") {
+        applicationIdSuffix = ".pr236"
+        versionNameSuffix = "-pr236"
+    }
     compileSdk = 36
 
     defaultConfig {
